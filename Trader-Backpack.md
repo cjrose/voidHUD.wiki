@@ -1,0 +1,3 @@
+This customization is for those who have a backpack that is organized in a specific way and would like to avoid accidentally clicking the sort button in the backpack. Basically all this does is remove it from the screen so you don't accidentally click it.
+
+To enable this customization, navigate to `voidHUD/_custom/_DISABLED` and move the `traderbp` folder to the `_custom` folder. You must restart your game to apply this change if it is already open.
