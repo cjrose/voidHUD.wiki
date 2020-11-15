@@ -12,6 +12,7 @@ List of all customizations:
 * [Streamer Mode](https://github.com/cjrose/voidHUD/wiki/Streamer-Mode)
 * [Bottom-Left Killstreak](https://github.com/cjrose/voidHUD/wiki/Bottom-Left-Killstreak)
 * [Crosshair Engineer Metal](https://github.com/cjrose/voidHUD/wiki/Crosshair-Engineer-Metal)
+* [Crosshair Medic Charge](https://github.com/cjrose/voidHUD/wiki/Crosshair-Medic-Charge)
 * [Menu Characters](https://github.com/cjrose/voidHUD/wiki/Menu-Characters)
 * [Trader Backpack](https://github.com/cjrose/voidHUD/wiki/Trader-Backpack)
 * [No Player Class](https://github.com/cjrose/voidHUD/wiki/No-Player-Class)
