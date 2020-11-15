@@ -1,8 +1,7 @@
-Welcome to the voidHUD wiki!
+# Welcome to the voidHUD wiki!
 
+This is the home of all the answers to your questions related to customizing this HUD. If you feel anything is missing, feel free to open an [issue](https://github.com/cjrose/voidHUD/issues).
 
+Any questions you may still have can be answered in the HUD Discord, found [here](https://discord.gg/NtQ3FsT).
 
-
-
-
-uhhh i forgot to work on this before releasing, the [staticHUD Wiki](https://github.com/cjrose/staticHUD/wiki) pretty much has the same customizations, so for install instructions go check that out.
+List of all customizations:
