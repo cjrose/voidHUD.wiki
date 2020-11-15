@@ -5,3 +5,13 @@ This is the home of all the answers to your questions related to customizing thi
 Any questions you may still have can be answered in the HUD Discord, found [here](https://discord.gg/NtQ3FsT).
 
 List of all customizations:
+* [Clovervidia Captions](https://github.com/cjrose/voidHUD/wiki/Clovervidia-Captions)
+* [HUD Crosshairs](https://github.com/cjrose/voidHUD/wiki/HUD-Crosshairs)
+* [HUD Colors](https://github.com/cjrose/voidHUD/wiki/HUD-Colors)
+* [Transparent Viewmodels](https://github.com/cjrose/voidHUD/wiki/Transparent-Viewmodels)
+* [Streamer Mode](https://github.com/cjrose/voidHUD/wiki/Streamer-Mode)
+* [Bottom-Left Killstreak](https://github.com/cjrose/voidHUD/wiki/Bottom-Left-Killstreak)
+* [Crosshair Engineer Metal](https://github.com/cjrose/voidHUD/wiki/Crosshair-Engineer-Metal)
+* [Menu Characters](https://github.com/cjrose/voidHUD/wiki/Menu-Characters)
+* [Trader Backpack](https://github.com/cjrose/voidHUD/wiki/Trader-Backpack)
+* [No Player Class](https://github.com/cjrose/voidHUD/wiki/No-Player-Class)
