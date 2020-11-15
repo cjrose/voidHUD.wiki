@@ -20,5 +20,6 @@ This section is only recommended to those who have a slight understanding of HUD
 ![font-example2](https://i.imgur.com/eZFTmus.png)
 9. Change the `"_voidhud/resource/fonts/sansation_bold.ttf"` to `"_voidhud/resource/fonts/your-font-name.ttf"` or `.otf` depending on it's format.
 10. Utilizing a find and replace feature (in Notepad++, Vim, etc.), replace all instances of `Sansation` with your font's name. Note, your font's name and it's file name may not be the same. Here is `Sansation_Bold.ttf` when opened in a font viewer. As you can see, the font name is `Sansation` in the font viewer (that's the name you will have to use in the find and replace.
+
 ![Sansation Example](https://i.imgur.com/2NUpzSs.png)
 11. Now restart your game and you *should* see your font. If you don't, make sure to go back through each of the steps above to double check for errors. 
