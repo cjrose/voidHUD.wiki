@@ -18,6 +18,7 @@ Let's start by finding the name of the element you would like to edit. For this 
 ![](https://i.imgur.com/bx0JXJ3.png)
 
 Finding a specific element can take some trial and error, you may have to play around with expanding some of the different elements.
+
 5. For our purposes, expand the **HudPlayerStatus**, as that is where the player health element is stored.
 6. Expand HudPlayerHealth
 7. Click through each of the elements under HudPlayerHealth, you will notice a red box will outline depending on what you're clicking on.
