@@ -50,3 +50,15 @@ If you installed Notepad++, navigate to Search -> Find in Files. Enter `PlayerSt
 
 ![](https://i.imgur.com/Xizraew.png)
 
+** NOTE: If you uncommentend or edited an existing font instance OR created a new font instance, then you MUST restart your game for your changes to take effect **
+
+## Changing the size
+1. Navigate back to the file containing the element you want to change. In our case, `hudplayerhealth.res`.
+2. Change the value of the `"font"` attribute to the font name you chose in the previous step. For this example, assume I'm lowering the size to 48, so my new `PlayerStatusHealthValue` and `PlayerStatusHealthValueShadow` would look like this:
+
+![](https://i.imgur.com/kSSbnRW.png)
+
+3. If you already restarted your game after editing the font instances, then all you need to do is open your console and run `hud_reloadscheme`. If you didn't already restart your game in the previous section, do so now, otherwise you won't see the correct font.
+
+## Congratulations
+You successfully edited the font size of an element! Hopefully this guide was helpful, and left you with no questions on how to change sizes of fonts in voidHUD. If you have any questions or feedback on this guide, please join the [HUD Discord](http://discord.gg/NtQ3FsT) and let me know!
