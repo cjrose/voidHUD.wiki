@@ -16,6 +16,7 @@ Let's start by finding the name of the element you would like to edit. For this 
 3. Open your console again and run the following string of commands: `sv_cheats 1;vgui_drawtree_draw_selected 1;vgui_cache_res_files 0;vgui_drawtree 1`
 4. Don't panic, the VGUI Hierarchy can be a scary thing at first. Expand the hierarchy until you see this:
 ![](https://i.imgur.com/bx0JXJ3.png)
+
 Finding a specific element can take some trial and error, you may have to play around with expanding some of the different elements.
 5. For our purposes, expand the **HudPlayerStatus**, as that is where the player health element is stored.
 6. Expand HudPlayerHealth
@@ -23,4 +24,14 @@ Finding a specific element can take some trial and error, you may have to play a
 8. For the purposes of this tutorial, the values we are wanting to change are both the elements PlayerStatusHealthValue and PlayerStatusHealthValueShadow. Please note editing the shadow is very important, otherwise you will have two separately sized health values.
 9. Open up Visual Studio Code or Notepad++. If you have VS Code, ensure the folder you have open is the `voidHUD-master` directory (the one with the folders such as _defaulthud, _voidhud, resource, etc...). Click the magnifying glass to open the search and type `PlayerStatusHealthValue`. Don't panic, there will be a lot of results, however we are searching for this specific entry:
 ![](https://i.imgur.com/Wo2Y6w4.png)
+
 **Please note that when you hover over the file name, it ends with `_voidhud/resource/ui/hudplayerhealth.res`. If you edit `_defaulthud/resource/ui/hudplayerhealth.res` your CHANGES WILL NOT DO ANYTHING**
+
+If you installed Notepad++, navigate to Search -> Find in Files. Enter `PlayerStatusHealthValue` in the *Find what:* field, and change the *Directory:* to path to the `voidHUD-master` folder. Press enter, you should get results like this:
+![](https://i.imgur.com/GsF6LdG.png)
+![](https://i.imgur.com/ToDiHk9.png)
+
+**Again, as previously, make sure you find the HudPlayerHealth.res file in the `_voidhud` folder, not the `_defaulthud` folder.**
+
+10. Now that you have your file to edit, open it and find the "PlayerStatusHealthValue" element.
+![](https://i.imgur.com/AgTQbzh.png)
