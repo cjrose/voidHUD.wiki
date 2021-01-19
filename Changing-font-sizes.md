@@ -15,6 +15,7 @@ Let's start by finding the name of the element you would like to edit. For this 
 2. Pick a team, class, etc..
 3. Open your console again and run the following string of commands: `sv_cheats 1;vgui_drawtree_draw_selected 1;vgui_cache_res_files 0;vgui_drawtree 1`
 4. Don't panic, the VGUI Hierarchy can be a scary thing at first. Expand the hierarchy until you see this:
+
 ![](https://i.imgur.com/bx0JXJ3.png)
 
 Finding a specific element can take some trial and error, you may have to play around with expanding some of the different elements.
@@ -24,15 +25,28 @@ Finding a specific element can take some trial and error, you may have to play a
 7. Click through each of the elements under HudPlayerHealth, you will notice a red box will outline depending on what you're clicking on.
 8. For the purposes of this tutorial, the values we are wanting to change are both the elements PlayerStatusHealthValue and PlayerStatusHealthValueShadow. Please note editing the shadow is very important, otherwise you will have two separately sized health values.
 9. Open up Visual Studio Code or Notepad++. If you have VS Code, ensure the folder you have open is the `voidHUD-master` directory (the one with the folders such as _defaulthud, _voidhud, resource, etc...). Click the magnifying glass to open the search and type `PlayerStatusHealthValue`. Don't panic, there will be a lot of results, however we are searching for this specific entry:
+
 ![](https://i.imgur.com/Wo2Y6w4.png)
 
 **Please note that when you hover over the file name, it ends with `_voidhud/resource/ui/hudplayerhealth.res`. If you edit `_defaulthud/resource/ui/hudplayerhealth.res` your CHANGES WILL NOT DO ANYTHING**
 
 If you installed Notepad++, navigate to Search -> Find in Files. Enter `PlayerStatusHealthValue` in the *Find what:* field, and change the *Directory:* to path to the `voidHUD-master` folder. Press enter, you should get results like this:
+
 ![](https://i.imgur.com/GsF6LdG.png)
 ![](https://i.imgur.com/ToDiHk9.png)
 
 **Again, as previously, make sure you find the HudPlayerHealth.res file in the `_voidhud` folder, not the `_defaulthud` folder.**
 
-10. Now that you have your file to edit, open it and find the "PlayerStatusHealthValue" element.
+## Finding the font instance
+1. Now that you have found the file that contains your element, open it, and scroll down to it:
+
 ![](https://i.imgur.com/AgTQbzh.png)
+
+2. Take a note of the `"font"` attribute of the element. For this example it is `"sb60"`.
+3. Keep that file open, but navigate to `voidHUD-master/_voidhud/resource/scheme/`. As of [Release 1.16.2021](../commit/a8213120665230c621d9352a5b565e642e8ffdf9), the default font for the HUD is product sans, however if you changed the font you wanted for the HUD, you will open the file related to which font you chose. For this example, we did not change the overall font of the HUD, so we will open the `fonts_productsans.res` file.
+4. Scroll down until you find `"sb60"` (double-check as there is s60 and sb60. The b means the font is bold)
+5. If you want a font size greater than 60, then you will need to create a new font instance, this can easily be done by copying the entire "sb60" element and pasting it. Then, to chose the new size of your font, change the `"tall"` value. I highly recommend choosing an even number here. Be sure to change the name of the instance (the part before the opening { and closing }) to a new name, preferably "sb" + the number you chose for your "tall" value. Keep this name in your head.
+6. If you want a font size less than 60, I recommend scrolling up a bit and trying to find a font size you feel might be a better fit, for our example we can say we want to lower the font to 48, However you notice the `//` in the lines all around the "sb48" instance. This line is only commented out because font instancing is pretty taxing to your game on startup, and it's best to cut out any font instances you don't use, but now that you *do* want to use it, go ahead and remove all the `//` in front of the lines. It should now look like this:
+
+![](https://i.imgur.com/Xizraew.png)
+
