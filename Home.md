@@ -7,6 +7,7 @@ Any questions you may still have can be answered in the HUD Discord, found [here
 List of all customizations:
 * [Clovervidia Captions](https://github.com/cjrose/voidHUD/wiki/Clovervidia-Captions)
 * [Alternative Fonts](https://github.com/cjrose/voidHUD/wiki/Alternative-Fonts)
+* [Changing Font Sizes](https://github.com/cjrose/voidHUD/wiki/Changing-font-sizes)
 * [HUD Crosshairs](https://github.com/cjrose/voidHUD/wiki/HUD-Crosshairs)
 * [HUD Colors](https://github.com/cjrose/voidHUD/wiki/HUD-Colors)
 * [Transparent Viewmodels](https://github.com/cjrose/voidHUD/wiki/Transparent-Viewmodels)
