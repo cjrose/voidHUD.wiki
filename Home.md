@@ -11,6 +11,7 @@ List of all customizations:
 * [HUD Colors](https://github.com/cjrose/voidHUD/wiki/HUD-Colors)
 * [Transparent Viewmodels](https://github.com/cjrose/voidHUD/wiki/Transparent-Viewmodels)
 * [Streamer Mode](https://github.com/cjrose/voidHUD/wiki/Streamer-Mode)
+* [HP Cross](https://github.com/cjrose/voidHUD/wiki/HP-Cross)
 * [Bottom-Left Killstreak](https://github.com/cjrose/voidHUD/wiki/Bottom-Left-Killstreak)
 * [Crosshair Engineer Metal](https://github.com/cjrose/voidHUD/wiki/Crosshair-Engineer-Metal)
 * [Crosshair Medic Charge](https://github.com/cjrose/voidHUD/wiki/Crosshair-Medic-Charge)
