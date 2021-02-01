@@ -1,7 +1,7 @@
 In `Release 11.15.2020`, I have added the ability to change the font used throughout the HUD for better customization. Here is a list of all the available fonts you can swap between. Below, I will include a guide on how to add your own font (if you would so choose).
 
 ![List of Fonts](https://i.imgur.com/gdUZSDQ.png)
-
+### Spongebob Font
 ![Spongebob Font](https://i.imgur.com/JFGnBfS.png)
 
 
