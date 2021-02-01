@@ -5,7 +5,10 @@ In `Release 11.15.2020`, I have added the ability to change the font used throug
 ![Spongebob Font](https://i.imgur.com/JFGnBfS.png)
 ### Bebas Neue
 ![Bebas Neue Font](https://i.imgur.com/fZLvdMO.png)
-
+### The Bold Font (staticHUD font)
+![The Bold Font](https://i.imgur.com/aHHmijF.png)
+### Blue Highway (boredHUD font)
+![Blue Highway](https://i.imgur.com/SBiFFjE.png)
 
 ## Installing an existing font
 Navigate to `voidHUD/_custom` and open the `font_customization.res` file with a text editor of your choice (Notepad++, Vim, etc.). By default, the only line not commented (lines starting with `//`) is the `#base "../_voidhud/resource/scheme/fonts.res"` line. Add `//` to the beginning of that line, and remove `//` from the beginning of the line for the font you want to use. You will need to restart your game for these settings to take effect.
