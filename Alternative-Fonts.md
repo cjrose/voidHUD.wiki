@@ -3,6 +3,8 @@ In `Release 11.15.2020`, I have added the ability to change the font used throug
 ![List of Fonts](https://i.imgur.com/gdUZSDQ.png)
 ### Spongebob Font
 ![Spongebob Font](https://i.imgur.com/JFGnBfS.png)
+### Bebas Neue
+![Bebas Neue Font](https://i.imgur.com/fZLvdMO.png)
 
 
 ## Installing an existing font
